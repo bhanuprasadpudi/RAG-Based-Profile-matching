@@ -1,0 +1,13 @@
+{
+  "jd_id": "JD-003",
+  "title": "Frontend Engineer (Angular/TypeScript)",
+  "required_experience_years": 3,
+  "must_have_skills": [
+    "Angular",
+    "TypeScript",
+    "RxJS",
+    "SCSS",
+    "Testing"
+  ],
+  "description": "Create polished Angular interfaces, work with design systems, and ensure test coverage and performance."
+}

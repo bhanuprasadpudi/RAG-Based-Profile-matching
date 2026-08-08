@@ -1,0 +1,13 @@
+{
+  "jd_id": "JD-005",
+  "title": "DevOps Engineer",
+  "required_experience_years": 6,
+  "must_have_skills": [
+    "Kubernetes",
+    "Docker",
+    "Terraform",
+    "Helm",
+    "Linux"
+  ],
+  "description": "Maintain production infrastructure, improve deployment reliability, and automate operational workflows."
+}

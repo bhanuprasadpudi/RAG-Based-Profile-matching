@@ -1,0 +1,11 @@
+openai==2.53.0
+streamlit==1.61.1
+pydantic==2.13.4
+python-dotenv==1.2.2
+chromadb==1.5.9
+pypdf==6.15.0
+pydantic-settings==2.15.0
+tiktoken==0.13.0
+reportlab==5.0.0
+matplotlib==3.11.1
+seaborn==0.13.2

@@ -1,0 +1,150 @@
+[
+  {
+    "candidate_id": "CAND_001",
+    "full_name": "Shreya Joshi",
+    "years_of_experience": 0,
+    "primary_skills": [
+      "Jest",
+      "Redux",
+      "Node.js",
+      "MongoDB",
+      "TypeScript"
+    ],
+    "resume_text": "Shreya Joshi is a 0-year junior technology professional with hands-on experience in Jest, Redux, Node.js, MongoDB. They have worked across product, platform, and data teams, contributing to scalable applications, automation initiatives, and customer-facing solutions. In previous roles at Aster Labs, BluePeak Systems, and PulseGrid, Shreya Joshi served as a software engineer intern and later as a junior analyst. Their work focused on improving system stability, shipping features faster, and collaborating closely with product managers, designers, and QA engineers. Key achievements include introduced observability practices that improved incident response, implemented search and retrieval features for internal knowledge bases, and designed data workflows that increased reporting accuracy. Shreya Joshi regularly works with Jest, Redux, Node.js, MongoDB, TypeScript, and has built solutions involving APIs, databases, cloud infrastructure, and automated testing. Education: M.S. in Software Engineering. Their strengths include ownership, debugging, communication, and turning ambiguous requirements into production-ready implementations. They are comfortable working in fast-paced environments and mentoring peers on best practices.",
+    "embedding_similarity": 0.77,
+    "experience_band": "Junior"
+  },
+  {
+    "candidate_id": "CAND_002",
+    "full_name": "Shreya Iyer",
+    "years_of_experience": 9,
+    "primary_skills": [
+      "Angular",
+      "SCSS",
+      "GraphQL",
+      "NgRx",
+      "Jest",
+      "RxJS"
+    ],
+    "resume_text": "Shreya Iyer is a 9-year senior technology professional with hands-on experience in Angular, SCSS, GraphQL, NgRx. They have worked across product, platform, and data teams, contributing to scalable applications, automation initiatives, and customer-facing solutions. In previous roles at NovaWorks, CloudForge, and Vertex Digital, Shreya Iyer served as a senior software engineer and later as a principal engineer. Their work focused on improving system stability, shipping features faster, and collaborating closely with product managers, designers, and QA engineers. Key achievements include reduced response times by 35% through query optimization, implemented search and retrieval features for internal knowledge bases, and built reusable components that accelerated delivery across teams. Shreya Iyer regularly works with Angular, SCSS, GraphQL, NgRx, Jest, RxJS, and has built solutions involving APIs, databases, cloud infrastructure, and automated testing. Education: MCA in Computer Applications. Their strengths include ownership, debugging, communication, and turning ambiguous requirements into production-ready implementations. They are comfortable working in fast-paced environments and mentoring peers on best practices.",
+    "embedding_similarity": 0.3,
+    "experience_band": "Senior"
+  },
+  {
+    "candidate_id": "CAND_003",
+    "full_name": "Isha Malhotra",
+    "years_of_experience": 2,
+    "primary_skills": [
+      "OpenAI API",
+      "Python",
+      "FastAPI",
+      "PostgreSQL",
+      "RAG",
+      "Docker"
+    ],
+    "resume_text": "Isha Malhotra is a 2-year junior technology professional with hands-on experience in OpenAI API, Python, FastAPI, PostgreSQL. They have worked across product, platform, and data teams, contributing to scalable applications, automation initiatives, and customer-facing solutions. In previous roles at NovaWorks, QuantumEdge, and PulseGrid, Isha Malhotra served as a software engineer intern and later as a junior analyst. Their work focused on improving system stability, shipping features faster, and collaborating closely with product managers, designers, and QA engineers. Key achievements include delivered customer-facing features used by thousands of users, improved deployment reliability by automating CI/CD pipelines, and helped migrate legacy systems to modern cloud-native architecture. Isha Malhotra regularly works with OpenAI API, Python, FastAPI, PostgreSQL, RAG, Docker, and has built solutions involving APIs, databases, cloud infrastructure, and automated testing. Education: B.E. in Information Technology. Their strengths include ownership, debugging, communication, and turning ambiguous requirements into production-ready implementations. They are comfortable working in fast-paced environments and mentoring peers on best practices.",
+    "embedding_similarity": 0.94,
+    "experience_band": "Junior"
+  },
+  {
+    "candidate_id": "CAND_004",
+    "full_name": "Kavya Joshi",
+    "years_of_experience": 0,
+    "primary_skills": [
+      "Dart",
+      "Firebase",
+      "Mobile CI/CD",
+      "Kotlin",
+      "Swift"
+    ],
+    "resume_text": "Kavya Joshi is a 0-year junior technology professional with hands-on experience in Dart, Firebase, Mobile CI/CD, Kotlin. They have worked across product, platform, and data teams, contributing to scalable applications, automation initiatives, and customer-facing solutions. In previous roles at Vertex Digital, NexaSoft, and BluePeak Systems, Kavya Joshi served as a software engineer intern and later as a junior analyst. Their work focused on improving system stability, shipping features faster, and collaborating closely with product managers, designers, and QA engineers. Key achievements include introduced observability practices that improved incident response, reduced response times by 35% through query optimization, and improved deployment reliability by automating CI/CD pipelines. Kavya Joshi regularly works with Dart, Firebase, Mobile CI/CD, Kotlin, Swift, and has built solutions involving APIs, databases, cloud infrastructure, and automated testing. Education: M.S. in Software Engineering. Their strengths include ownership, debugging, communication, and turning ambiguous requirements into production-ready implementations. They are comfortable working in fast-paced environments and mentoring peers on best practices.",
+    "embedding_similarity": 0.44,
+    "experience_band": "Junior"
+  },
+  {
+    "candidate_id": "CAND_005",
+    "full_name": "Shreya Gupta",
+    "years_of_experience": 3,
+    "primary_skills": [
+      "RxJS",
+      "NgRx",
+      "SCSS",
+      "GraphQL",
+      "Angular"
+    ],
+    "resume_text": "Shreya Gupta is a 3-year mid-level technology professional with hands-on experience in RxJS, NgRx, SCSS, GraphQL. They have worked across product, platform, and data teams, contributing to scalable applications, automation initiatives, and customer-facing solutions. In previous roles at PulseGrid, BluePeak Systems, and Orbit Analytics, Shreya Gupta served as a software engineer and later as a backend engineer. Their work focused on improving system stability, shipping features faster, and collaborating closely with product managers, designers, and QA engineers. Key achievements include improved deployment reliability by automating CI/CD pipelines, implemented search and retrieval features for internal knowledge bases, and introduced observability practices that improved incident response. Shreya Gupta regularly works with RxJS, NgRx, SCSS, GraphQL, Angular, and has built solutions involving APIs, databases, cloud infrastructure, and automated testing. Education: B.Tech in Computer Science. Their strengths include ownership, debugging, communication, and turning ambiguous requirements into production-ready implementations. They are comfortable working in fast-paced environments and mentoring peers on best practices.",
+    "embedding_similarity": 0.92,
+    "experience_band": "Mid-Level"
+  },
+  {
+    "candidate_id": "CAND_006",
+    "full_name": "Aanya Gupta",
+    "years_of_experience": 4,
+    "primary_skills": [
+      "Node.js",
+      "Jest",
+      "MongoDB",
+      "React"
+    ],
+    "resume_text": "Aanya Gupta is a 4-year mid-level technology professional with hands-on experience in Node.js, Jest, MongoDB, React. They have worked across product, platform, and data teams, contributing to scalable applications, automation initiatives, and customer-facing solutions. In previous roles at NexaSoft, Aster Labs, and PulseGrid, Aanya Gupta served as a data engineer and later as a backend engineer. Their work focused on improving system stability, shipping features faster, and collaborating closely with product managers, designers, and QA engineers. Key achievements include improved deployment reliability by automating CI/CD pipelines, implemented search and retrieval features for internal knowledge bases, and built reusable components that accelerated delivery across teams. Aanya Gupta regularly works with Node.js, Jest, MongoDB, React, and has built solutions involving APIs, databases, cloud infrastructure, and automated testing. Education: B.Sc. in Data Science. Their strengths include ownership, debugging, communication, and turning ambiguous requirements into production-ready implementations. They are comfortable working in fast-paced environments and mentoring peers on best practices.",
+    "embedding_similarity": 0.71,
+    "experience_band": "Mid-Level"
+  },
+  {
+    "candidate_id": "CAND_007",
+    "full_name": "Arjun Sethi",
+    "years_of_experience": 10,
+    "primary_skills": [
+      "Terraform",
+      "CI/CD",
+      "Prometheus",
+      "Helm",
+      "Kubernetes"
+    ],
+    "resume_text": "Arjun Sethi is a 10-year senior technology professional with hands-on experience in Terraform, CI/CD, Prometheus, Helm. They have worked across product, platform, and data teams, contributing to scalable applications, automation initiatives, and customer-facing solutions. In previous roles at NovaWorks, Orbit Analytics, and NexaSoft, Arjun Sethi served as a senior software engineer and later as a principal engineer. Their work focused on improving system stability, shipping features faster, and collaborating closely with product managers, designers, and QA engineers. Key achievements include reduced response times by 35% through query optimization, designed data workflows that increased reporting accuracy, and introduced observability practices that improved incident response. Arjun Sethi regularly works with Terraform, CI/CD, Prometheus, Helm, Kubernetes, and has built solutions involving APIs, databases, cloud infrastructure, and automated testing. Education: M.S. in Software Engineering. Their strengths include ownership, debugging, communication, and turning ambiguous requirements into production-ready implementations. They are comfortable working in fast-paced environments and mentoring peers on best practices.",
+    "embedding_similarity": 0.5,
+    "experience_band": "Senior"
+  },
+  {
+    "candidate_id": "CAND_008",
+    "full_name": "Riya Bhatia",
+    "years_of_experience": 3,
+    "primary_skills": [
+      "Mobile CI/CD",
+      "Flutter",
+      "REST APIs",
+      "Swift"
+    ],
+    "resume_text": "Riya Bhatia is a 3-year mid-level technology professional with hands-on experience in Mobile CI/CD, Flutter, REST APIs, Swift. They have worked across product, platform, and data teams, contributing to scalable applications, automation initiatives, and customer-facing solutions. In previous roles at Vertex Digital, Orbit Analytics, and Aster Labs, Riya Bhatia served as a software engineer and later as a full stack developer. Their work focused on improving system stability, shipping features faster, and collaborating closely with product managers, designers, and QA engineers. Key achievements include helped migrate legacy systems to modern cloud-native architecture, built reusable components that accelerated delivery across teams, and designed data workflows that increased reporting accuracy. Riya Bhatia regularly works with Mobile CI/CD, Flutter, REST APIs, Swift, and has built solutions involving APIs, databases, cloud infrastructure, and automated testing. Education: B.E. in Information Technology. Their strengths include ownership, debugging, communication, and turning ambiguous requirements into production-ready implementations. They are comfortable working in fast-paced environments and mentoring peers on best practices.",
+    "embedding_similarity": 0.31,
+    "experience_band": "Mid-Level"
+  },
+  {
+    "candidate_id": "CAND_009",
+    "full_name": "Sanjay Patel",
+    "years_of_experience": 5,
+    "primary_skills": [
+      "REST APIs",
+      "Flutter",
+      "Firebase",
+      "Dart"
+    ],
+    "resume_text": "Sanjay Patel is a 5-year mid-level technology professional with hands-on experience in REST APIs, Flutter, Firebase, Dart. They have worked across product, platform, and data teams, contributing to scalable applications, automation initiatives, and customer-facing solutions. In previous roles at NovaWorks, Vertex Digital, and BluePeak Systems, Sanjay Patel served as a full stack developer and later as a software engineer. Their work focused on improving system stability, shipping features faster, and collaborating closely with product managers, designers, and QA engineers. Key achievements include introduced observability practices that improved incident response, designed data workflows that increased reporting accuracy, and built reusable components that accelerated delivery across teams. Sanjay Patel regularly works with REST APIs, Flutter, Firebase, Dart, and has built solutions involving APIs, databases, cloud infrastructure, and automated testing. Education: B.Tech in Computer Science. Their strengths include ownership, debugging, communication, and turning ambiguous requirements into production-ready implementations. They are comfortable working in fast-paced environments and mentoring peers on best practices.",
+    "embedding_similarity": 0.84,
+    "experience_band": "Mid-Level"
+  },
+  {
+    "candidate_id": "CAND_010",
+    "full_name": "Nikhil Kapoor",
+    "years_of_experience": 1,
+    "primary_skills": [
+      "ChromaDB",
+      "Docker",
+      "PostgreSQL",
+      "FastAPI"
+    ],
+    "resume_text": "Nikhil Kapoor is a 1-year junior technology professional with hands-on experience in ChromaDB, Docker, PostgreSQL, FastAPI. They have worked across product, platform, and data teams, contributing to scalable applications, automation initiatives, and customer-facing solutions. In previous roles at BluePeak Systems, QuantumEdge, and CloudForge, Nikhil Kapoor served as a software engineer intern and later as a associate developer. Their work focused on improving system stability, shipping features faster, and collaborating closely with product managers, designers, and QA engineers. Key achievements include reduced response times by 35% through query optimization, delivered customer-facing features used by thousands of users, and introduced observability practices that improved incident response. Nikhil Kapoor regularly works with ChromaDB, Docker, PostgreSQL, FastAPI, and has built solutions involving APIs, databases, cloud infrastructure, and automated testing. Education: B.Sc. in Data Science. Their strengths include ownership, debugging, communication, and turning ambiguous requirements into production-ready implementations. They are comfortable working in fast-paced environments and mentoring peers on best practices.",
+    "embedding_similarity": 0.34,
+    "experience_band": "Junior"
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "jd_id": "JD-001",
+  "title": "Senior Python RAG Engineer",
+  "required_experience_years": 5,
+  "must_have_skills": [
+    "Python",
+    "OpenAI API",
+    "ChromaDB",
+    "RAG",
+    "FastAPI"
+  ],
+  "description": "Build and deploy retrieval-augmented generation systems, improve retrieval quality, and work closely with product and data teams."
+}

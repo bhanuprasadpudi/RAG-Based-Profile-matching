@@ -1,0 +1,117 @@
+[
+  {
+    "candidate_name": "Meera Joshi",
+    "file_path": "data\\resumes\\resume_21.pdf",
+    "experience_years": 2.0,
+    "highest_education": "B.E. in Information Technology",
+    "skills": [
+      "Communication",
+      "FastAPI",
+      "LangChain",
+      "Leadership",
+      "OpenAI API",
+      "Python"
+    ],
+    "dense_score": 0.5052440598317803,
+    "sparse_score": 4.346118328801093,
+    "hybrid_score": 1.0,
+    "retrieval_rank": 1,
+    "match_score": 80,
+    "match_level": "Strong",
+    "matched_skills": [
+      "Python",
+      "OpenAI API"
+    ],
+    "missing_skills": [
+      "RAG",
+      "LLM"
+    ],
+    "strengths": [
+      "2 years of relevant experience",
+      "Experience with OpenAI API",
+      "Proficient in Python"
+    ],
+    "gaps": [
+      "Lack of experience with RAG",
+      "Lack of experience with LLM"
+    ],
+    "executive_reasoning": "Meera Joshi has the required experience and strong skills in Python and OpenAI API, which are essential for the Senior AI Engineer role. However, she lacks experience with RAG and LLM, which are also critical for the position."
+  },
+  {
+    "candidate_name": "Sanjay Iyer",
+    "file_path": "data\\resumes\\resume_07.pdf",
+    "experience_years": 7.0,
+    "highest_education": "B.E. in Information Technology",
+    "skills": [
+      "ChromaDB",
+      "Communication",
+      "FastAPI",
+      "LangChain",
+      "Leadership",
+      "Python"
+    ],
+    "dense_score": 0.4922353557546862,
+    "sparse_score": 2.280954730380249,
+    "hybrid_score": 0.7944818725191016,
+    "retrieval_rank": 2,
+    "match_score": 80,
+    "match_level": "Strong",
+    "matched_skills": [
+      "Python",
+      "RAG",
+      "OpenAI API"
+    ],
+    "missing_skills": [
+      "LLM"
+    ],
+    "strengths": [
+      "7 years of experience",
+      "Experience in product-led environments",
+      "Designed embeddings pipelines",
+      "Built RAG retrieval"
+    ],
+    "gaps": [
+      "No direct experience with LLM"
+    ],
+    "executive_reasoning": "Sanjay has extensive experience in AI-related projects and has worked with relevant technologies, including Python and RAG. However, he lacks specific experience with LLM, which is a required skill for the position."
+  },
+  {
+    "candidate_name": "Priya Patel",
+    "file_path": "data\\resumes\\resume_24.pdf",
+    "experience_years": 7.0,
+    "highest_education": "M.S. in Software Engineering",
+    "skills": [
+      "Communication",
+      "Leadership",
+      "MLflow",
+      "Python",
+      "SQL",
+      "Scikit-learn"
+    ],
+    "dense_score": 0.45670180033567703,
+    "sparse_score": 0.0659096339608442,
+    "hybrid_score": 0.5484199569077605,
+    "retrieval_rank": 3,
+    "match_score": 3,
+    "match_level": "Weak",
+    "matched_skills": [
+      "Python"
+    ],
+    "missing_skills": [
+      "RAG",
+      "LLM",
+      "OpenAI API"
+    ],
+    "strengths": [
+      "7 years of experience",
+      "M.S. in Software Engineering",
+      "Strong communication and leadership skills"
+    ],
+    "gaps": [
+      "Lack of experience with RAG",
+      "Lack of experience with LLM",
+      "Lack of experience with OpenAI API"
+    ],
+    "executive_reasoning": "While the candidate has significant experience and a relevant educational background, they lack key skills specifically required for the Senior AI Engineer position, particularly in RAG, LLM, and OpenAI API."
+  }
+]

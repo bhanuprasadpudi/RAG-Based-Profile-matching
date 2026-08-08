@@ -1,0 +1,13 @@
+{
+  "jd_id": "JD-004",
+  "title": "Full Stack Developer (React/Node)",
+  "required_experience_years": 4,
+  "must_have_skills": [
+    "React",
+    "Node.js",
+    "Express",
+    "MongoDB",
+    "TypeScript"
+  ],
+  "description": "Own full-stack features from UI to APIs and help modernize the product platform."
+}

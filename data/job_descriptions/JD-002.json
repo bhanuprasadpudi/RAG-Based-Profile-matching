@@ -1,0 +1,13 @@
+{
+  "jd_id": "JD-002",
+  "title": "Java Backend Developer",
+  "required_experience_years": 4,
+  "must_have_skills": [
+    "Java",
+    "Spring Boot",
+    "Microservices",
+    "SQL",
+    "Docker"
+  ],
+  "description": "Develop scalable backend services, expose APIs, and support cloud deployments for enterprise products."
+}
